@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &9208525292287300483
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6785504101124513790}
+  - component: {fileID: 4905176285392002269}
+  m_Layer: 0
+  m_Name: Object Pool Manager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6785504101124513790
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9208525292287300483}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4905176285392002269
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9208525292287300483}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b598c18fdc3d984e8ccccadfbf98678, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  debugMode: 0
+  pools:
+  - name: Projectile
+    prefab: {fileID: 2452901441839015008, guid: 0258075c4ce7ed143b1bd7b1501c47a6, type: 3}
+    size: 50
+    hideInHierachy: 1
+  - name: Enemy Chaser
+    prefab: {fileID: 2254088089606642490, guid: a44529165aff5414d8d47159cb4c3c98, type: 3}
+    size: 15
+    hideInHierachy: 1
+  - name: Enemy Shooter
+    prefab: {fileID: 1766721432678711001, guid: 740b64166c6559e43bb466e97a91244b, type: 3}
+    size: 15
+    hideInHierachy: 1
+  - name: DoubleDash PowerUp
+    prefab: {fileID: 537037317963702695, guid: bd8a08c4e310421478f24fd1073de997, type: 3}
+    size: 5
+    hideInHierachy: 0
+  - name: SpeedBoost PowerUp
+    prefab: {fileID: 2806311626507855545, guid: 2a57ccf834670c2469fb34fdc915268d, type: 3}
+    size: 5
+    hideInHierachy: 0
+  - name: Shield PowerUp
+    prefab: {fileID: 1762227100947481376, guid: 454c0d3a826a72e4eb46431ac235a621, type: 3}
+    size: 5
+    hideInHierachy: 0
